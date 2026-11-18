@@ -5,7 +5,7 @@ name: Tute Costa
 email: tutecosta@protonmail.com
 description: "Staff Software Engineer from Córdoba, Argentina"
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://www.tutecosta.com/"
+url: "https://www.tutecosta.com"
 repository: "tute/tute.github.io"
 
 # Theme settings
