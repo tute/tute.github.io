@@ -25,9 +25,21 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/tute"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/tute-costa/"
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:tutecosta@protonmail.com"
+
+social:
+  type: Person
+  name: "Tute Costa"
+  links:
+    - "https://www.tutecosta.com/"
+    - "https://www.linkedin.com/in/tute-costa/"
+    - "https://github.com/tute"
+    - "https://x.com/tutec"
 
 # Site Footer
 footer:
@@ -38,6 +50,9 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/tute"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/tute-costa/"
 
 # Reading Files
 include:
